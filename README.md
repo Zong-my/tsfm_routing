@@ -1,5 +1,7 @@
 # AHPAT
 
+![AHPAT framework](docs/fig1_framework_design.png)
+
 Reproducibility package for the paper submitted to the *Applied Energy* special issue on large models for next-generation energy systems.
 
 ## Overview
