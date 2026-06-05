@@ -1,6 +1,6 @@
-# AHPAT
+# TSFM Routing
 
-![AHPAT framework](docs/fig1_framework_design.png)
+![TSFM Routing framework](docs/fig1_framework_design.png)
 
 Reproducibility package for the paper submitted to the *Applied Energy* special issue on large models for next-generation energy systems.
 
@@ -53,7 +53,7 @@ pip install -r requirements.txt
 ## Repository Structure
 
 ```
-ahpat/
+tsfm_routing/
 ├── data/
 │   ├── energy_tsfm_canonical/           # Canonical parquet data (5 domains, ~34 MB)
 │   ├── energy_tsfm_formal_windows/      # Pre-computed formal window membership (~71 MB)
